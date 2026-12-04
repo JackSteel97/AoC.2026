@@ -23,4 +23,8 @@
       <ProjectReference Include="..\AoC.2026\AoC.2026.csproj" />
     </ItemGroup>
 
+    <PropertyGroup>
+        <EnableSourceLink>false</EnableSourceLink>
+        <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    </PropertyGroup>
 </Project>

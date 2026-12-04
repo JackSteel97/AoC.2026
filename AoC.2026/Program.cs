@@ -1,6 +1,7 @@
 ﻿using AoC._2026.Day1;
 using AoC._2026.Day2;
 using AoC._2026.Day3;
+using AoC._2026.Day4;
 
 namespace AoC._2026;
 
@@ -21,6 +22,11 @@ class Program
         Console.WriteLine("======================= Day 3 =======================");
         Console.WriteLine(new Day3Problem().Execute());
         Console.WriteLine(new Day3Problem().ExecutePart2());
+        Console.WriteLine("=====================================================");
+        
+        Console.WriteLine("======================= Day 4 =======================");
+        Console.WriteLine(new Day4Problem().Execute());
+        Console.WriteLine(new Day4Problem().ExecutePart2());
         Console.WriteLine("=====================================================");
     }
 }

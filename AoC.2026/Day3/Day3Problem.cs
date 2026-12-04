@@ -1,6 +1,4 @@
-﻿using System.Text;
-using AoC._2026.Day2;
-
+﻿
 namespace AoC._2026.Day3;
 
 public class Day3Problem
